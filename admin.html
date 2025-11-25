@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Admin Dashboard | TrailMatrix</title>
   <link rel="stylesheet" href="assets/css/style.css" />
+  <style>.brand-admin{display:flex;align-items:center;gap:.6rem;padding:1rem 0}.brand-admin .logo{width:50px;height:50px;border-radius:50%;object-fit:cover;border:2px solid var(--brand);box-shadow:0 4px 12px rgba(55,178,77,.3)}.brand-admin h1{margin:0;font-size:1.5rem}</style>
   <style>
     .admin-wrap{max-width:1200px;margin:0 auto;padding:2rem 1.2rem}
     .table-wrapper{overflow-x:auto;width:100%}
@@ -40,13 +41,21 @@
 <body>
   <header class="header">
     <div class="container nav">
-      <div class="brand"><a href="index.html">TrailMatrix</a></div>
+      <div class="brand">
+        <a href="index.html">
+          <img src="assets/img/Trail Matrix logo.jpg" alt="TrailMatrix Logo" class="logo">
+          <span>TrailMatrix</span>
+        </a>
+      </div>
       <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu">☰</button>
       <nav class="nav-links" id="nav-menu" aria-label="Primary">
         <a href="admin.html" aria-current="page">Dashboard</a>
         <a href="admin.html#mountains">Mountains</a>
         <a href="admin.html#bookings">Bookings</a>
         <a href="index.html" target="_blank">View Site</a>
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme" title="Toggle dark/light mode">
+          <span id="theme-icon">☀️</span>
+        </button>
       </nav>
     </div>
   </header>

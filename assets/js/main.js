@@ -1,6 +1,22 @@
 // TrailMatrix Shared JS
 // Renders featured, lists, detail, and booking totals from data/mountains.json
 (function(){
+  // Theme toggle
+  const themeToggle = document.getElementById('theme-toggle');
+  const themeIcon = document.getElementById('theme-icon');
+  const currentTheme = localStorage.getItem('theme') || 'dark';
+  
+  document.documentElement.setAttribute('data-theme', currentTheme);
+  if(themeIcon) themeIcon.textContent = currentTheme === 'dark' ? '☀️' : '🌙';
+
+  themeToggle?.addEventListener('click', () => {
+    const theme = document.documentElement.getAttribute('data-theme');
+    const newTheme = theme === 'dark' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', newTheme);
+    localStorage.setItem('theme', newTheme);
+    if(themeIcon) themeIcon.textContent = newTheme === 'dark' ? '☀️' : '🌙';
+  });
+
   const navToggle = document.querySelector('.nav-toggle');
   const navLinks = document.querySelector('.nav-links');
   navToggle?.addEventListener('click',()=>{
