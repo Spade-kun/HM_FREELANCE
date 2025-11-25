@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TrailMatrix | Your Gateway to Malaybalay’s Mountain Trails</title>
+  <meta name="description" content="Explore Malaybalay’s mountains, book your trail, choose a guide, and hike responsibly — all in one platform." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <div class="brand"><a href="index.html">TrailMatrix</a></div>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu">☰</button>
+      <nav class="nav-links" id="nav-menu" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="explore.html">Explore Mountains</a>
+        <a href="about.html">About</a>
+        <a href="safety.html">Safety</a>
+        <a href="contact.html">Contact</a>
+        <a class="btn sm" href="booking.html">Book a Trail</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1 class="title">Your Gateway to Malaybalay’s Mountain Trails</h1>
+        <p class="lead">Explore multiple mountains, book your trail, choose a guide, and hike responsibly — all in one platform.</p>
+        <div class="cta">
+          <a class="btn xl" href="booking.html">Book a Trail</a>
+          <a class="btn xl secondary" href="explore.html">Explore Mountains</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container section-head">
+        <h2>Hiking Made Simple</h2>
+        <p>TrailMatrix connects you to the best trails in Malaybalay. Book your hike, select your guide, check trail details, and ensure a safe and sustainable adventure.</p>
+      </div>
+      <div class="container grid cols-3">
+        <article class="card">
+          <div class="body">
+            <h3>1. Choose Your Trail</h3>
+            <p>Select from multiple mountains and trails.</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="body">
+            <h3>2. Book Your Date & Guide</h3>
+            <p>Reserve your slot and pick your preferred guide.</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="body">
+            <h3>3. Hike & Enjoy</h3>
+            <p>Receive confirmation and enjoy your eco-friendly adventure.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container section-head">
+        <h2>Featured Mountains</h2>
+        <p>Quick picks from Malaybalay’s beloved peaks.</p>
+      </div>
+      <div class="container carousel">
+        <button id="feature-prev" class="prev" aria-label="Previous">‹</button>
+        <div id="featured-mountains" class="carousel-track" aria-live="polite"></div>
+        <button id="feature-next" class="next" aria-label="Next">›</button>
+      </div>
+      <div class="container center mt-2">
+        <a class="btn secondary" href="explore.html">View All Trails</a>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="benefits-title">
+      <div class="container section-head">
+        <h2 id="benefits-title">Why TrailMatrix</h2>
+      </div>
+      <div class="container grid cols-2">
+        <article class="card"><div class="body"><h3>Real-time Booking</h3><p>Never worry about overcrowding.</p></div></article>
+        <article class="card"><div class="body"><h3>Choose Your Guide</h3><p>Local experts ensure safety and guidance.</p></div></article>
+        <article class="card"><div class="body"><h3>Eco-Friendly Tourism</h3><p>Protect nature while hiking.</p></div></article>
+        <article class="card"><div class="body"><h3>Easy & Accessible</h3><p>Book online anytime, anywhere.</p></div></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© <span id="year"></span> TrailMatrix</div>
+  </footer>
+
+  <script>document.getElementById('year').textContent=new Date().getFullYear()</script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

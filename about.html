@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About | TrailMatrix</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <div class="brand"><a href="index.html">TrailMatrix</a></div>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu">☰</button>
+      <nav class="nav-links" id="nav-menu" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="explore.html">Explore Mountains</a>
+        <a href="about.html" aria-current="page">About</a>
+        <a href="safety.html">Safety</a>
+        <a href="contact.html">Contact</a>
+        <a class="btn sm" href="booking.html">Book a Trail</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="section">
+      <div class="container section-head">
+        <h1>Connecting Trails. Guiding Adventures.</h1>
+        <p>TrailMatrix is a centralized booking and visitor-management system for Malaybalay’s mountains. Our mission is to make hiking accessible, safe, and sustainable while empowering local communities and protecting natural landscapes.</p>
+      </div>
+      <div class="container grid cols-2">
+        <article class="card"><div class="body"><h3>Mission</h3><p>To connect visitors to multiple trails while promoting responsible tourism.</p></div></article>
+        <article class="card"><div class="body"><h3>Vision</h3><p>A well-managed network of mountain trails for eco-tourism and community development.</p></div></article>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="container">© <span id="year"></span> TrailMatrix</div></footer>
+  <script>document.getElementById('year').textContent=new Date().getFullYear()</script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

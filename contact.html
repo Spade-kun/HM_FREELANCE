@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact | TrailMatrix</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <div class="brand"><a href="index.html">TrailMatrix</a></div>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu">☰</button>
+      <nav class="nav-links" id="nav-menu" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="explore.html">Explore Mountains</a>
+        <a href="about.html">About</a>
+        <a href="safety.html">Safety</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+        <a class="btn sm" href="booking.html">Book a Trail</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="section">
+      <div class="container section-head">
+        <h1>Get in Touch</h1>
+        <p>Questions? Need assistance with booking or trail information? Reach out to us!</p>
+      </div>
+      <div class="container grid cols-2">
+        <article class="card">
+          <div class="body">
+            <h3>Contact Info</h3>
+            <p class="m-0">Email: <a href="mailto:hello@trailmatrix.example">hello@trailmatrix.example</a></p>
+            <p class="m-0 mt-1">Hotline: <a href="tel:+639001234567">+63 900 123 4567</a></p>
+            <p class="m-0 mt-1">Facebook / Instagram: <a href="#">@trailmatrix</a></p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="body">
+            <h3>Contact Form</h3>
+            <form action="mailto:hello@trailmatrix.example" method="post" enctype="text/plain" class="form">
+              <div class="field"><label for="cname">Name</label><input id="cname" name="name" type="text" required></div>
+              <div class="field"><label for="cemail">Email</label><input id="cemail" name="email" type="email" required></div>
+              <div class="field"><label for="cmsg">Message</label><textarea id="cmsg" name="message" rows="4" required></textarea></div>
+              <button class="btn" type="submit">Send</button>
+            </form>
+            <p class="help mt-1">Note: Mail client opens to send your message.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="container">© <span id="year"></span> TrailMatrix</div></footer>
+  <script>document.getElementById('year').textContent=new Date().getFullYear()</script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

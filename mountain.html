@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Trail Details | TrailMatrix</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <div class="brand"><a href="index.html">TrailMatrix</a></div>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu">☰</button>
+      <nav class="nav-links" id="nav-menu" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="explore.html">Explore Mountains</a>
+        <a href="about.html">About</a>
+        <a href="safety.html">Safety</a>
+        <a href="contact.html">Contact</a>
+        <a class="btn sm" href="booking.html">Book a Trail</a>
+      </nav>
+    </div>
+  </header>
+  <main class="section">
+    <div class="container" id="mountain-detail" aria-live="polite"></div>
+  </main>
+  <footer class="footer"><div class="container">© <span id="year"></span> TrailMatrix</div></footer>
+  <script>document.getElementById('year').textContent=new Date().getFullYear()</script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

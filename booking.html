@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Book Your Adventure | TrailMatrix</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <div class="brand"><a href="index.html">TrailMatrix</a></div>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu">☰</button>
+      <nav class="nav-links" id="nav-menu" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="explore.html">Explore Mountains</a>
+        <a href="about.html">About</a>
+        <a href="safety.html">Safety</a>
+        <a href="contact.html">Contact</a>
+        <a class="btn sm" href="booking.html" aria-current="page">Book a Trail</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="section">
+      <div class="container section-head">
+        <h1>Book Your Adventure</h1>
+        <p>Reserve your slot on your chosen trail, select your guide, and enjoy a seamless hiking experience.</p>
+      </div>
+      <div class="container">
+        <form id="booking-form" class="form" novalidate>
+          <div class="field">
+            <label for="name">Full Name</label>
+            <input id="name" name="name" type="text" required placeholder="Juan Dela Cruz" />
+          </div>
+          <div class="field">
+            <label for="contact">Contact (Email or Phone)</label>
+            <input id="contact" name="contact" type="text" required placeholder="you@example.com / +63" />
+          </div>
+          <div class="field">
+            <label for="mountain">Mountain / Trail</label>
+            <select id="mountain" name="mountain" required></select>
+          </div>
+          <div class="field">
+            <label for="date">Date</label>
+            <input id="date" name="date" type="date" required />
+          </div>
+          <div class="field">
+            <label for="time">Time</label>
+            <input id="time" name="time" type="time" value="05:00" />
+          </div>
+          <div class="field">
+            <label for="guide">Guide Selection</label>
+            <select id="guide" name="guide">
+              <option value="none">No Guide</option>
+              <option value="standard">Standard (₱150 per group)</option>
+              <option value="premium">Premium (₱500 per group)</option>
+            </select>
+            <div class="help">Guide is optional; premium offers enhanced support & storytelling.</div>
+          </div>
+          <div class="field">
+            <label for="visitors">Number of Visitors</label>
+            <input id="visitors" name="visitors" type="number" min="1" value="1" />
+            <div class="help">Guide ratio varies per trail (e.g., 1:5 or 1:7). Large groups may require additional guides.</div>
+          </div>
+          <div class="card">
+            <div class="body">
+              <h3 class="m-0">Pricing Breakdown</h3>
+              <div id="breakdown" class="mt-1"></div>
+              <div class="total">Total: <span id="total">₱0</span></div>
+            </div>
+          </div>
+          <div class="field mt-2">
+            <label>Payment Method (optional)</label>
+            <div class="grid cols-2">
+              <label><input type="radio" name="pay" value="gcash"> GCash</label>
+              <label><input type="radio" name="pay" value="paymaya"> PayMaya</label>
+              <label><input type="radio" name="pay" value="online"> Online</label>
+              <label><input type="radio" name="pay" value="cash" checked> Cash on Site</label>
+            </div>
+          </div>
+          <button class="btn" type="submit">Confirm Booking</button>
+        </form>
+        <div id="confirm-wrap" class="hidden"></div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="container">© <span id="year"></span> TrailMatrix</div></footer>
+  <script>document.getElementById('year').textContent=new Date().getFullYear()</script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
