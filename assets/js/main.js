@@ -29,10 +29,97 @@
 
   const fmtPHP = v => `₱${Number(v).toLocaleString('en-PH')}`;
 
-  async function getMountains(){
-    const res = await fetch('data/mountains.json', {cache:'no-cache'});
-    if(!res.ok) throw new Error('Failed loading mountains');
-    return res.json();
+  // Static mountain data - no server required!
+  const MOUNTAINS_DATA = [
+    {
+      "id": "twotrees",
+      "name": "Two Trees Peak",
+      "imageFile": "Two Trees Peak.jpg",
+      "difficulty": "Easy",
+      "time": "30–45 minutes",
+      "distanceKm": 1.5,
+      "entryFee": 20,
+      "environmentalFee": 50,
+      "guideFees": { "standard": 150, "premium": 500 },
+      "ratio": "1:10",
+      "summary": "Gentle ascent with city-and-valley views; ideal for first-timers.",
+      "features": ["City Overlook", "Beginner Friendly", "Short Hike"]
+    },
+    {
+      "id": "aniningpan",
+      "name": "Aniningpan Ridge",
+      "imageFile": "Aniningpan Ridge.jpg",
+      "difficulty": "Moderate",
+      "time": "2–3 hours",
+      "distanceKm": 6,
+      "entryFee": 50,
+      "environmentalFee": 50,
+      "guideFees": { "standard": 150, "premium": 500 },
+      "ratio": "1:7",
+      "summary": "Long ridgeline walk with rolling terrain and windy viewpoints.",
+      "features": ["Ridge Walk", "Breezy Vistas", "Rolling Terrain"]
+    },
+    {
+      "id": "tralala",
+      "name": "Mt. Tralala",
+      "imageFile": "Mt. Tralala.jpg",
+      "difficulty": "Hard",
+      "time": "4–6 hours",
+      "distanceKm": 10,
+      "entryFee": 100,
+      "environmentalFee": 50,
+      "guideFees": { "standard": 150, "premium": 500 },
+      "ratio": "1:5",
+      "summary": "Steeper pitches and forested segments for experienced hikers.",
+      "features": ["Steep Ascent", "Forest Shade", "Challenging"]
+    },
+    {
+      "id": "capistrano",
+      "name": "Mt. Capistrano",
+      "imageFile": "Mt. Capistrano.jpg",
+      "difficulty": "Moderate",
+      "time": "1–2 hours",
+      "distanceKm": 5,
+      "entryFee": 100,
+      "environmentalFee": 50,
+      "guideFees": { "standard": 150, "premium": 500 },
+      "ratio": "1:5",
+      "summary": "Scenic peak with limestone outcrops and iconic summit views.",
+      "features": ["Panoramic Views", "Limestone Outcrops", "Popular"]
+    },
+    {
+      "id": "pamolao",
+      "name": "Pamolao Ridge",
+      "imageFile": "Pamolao Ridge.jpg",
+      "difficulty": "Moderate",
+      "time": "2–3 hours",
+      "distanceKm": 7,
+      "entryFee": 50,
+      "environmentalFee": 50,
+      "guideFees": { "standard": 150, "premium": 500 },
+      "ratio": "1:7",
+      "summary": "Open ridge with grassland segments and long valley panoramas.",
+      "features": ["Grasslands", "Long Vistas", "Sunset Spots"]
+    },
+    {
+      "id": "kiamo",
+      "name": "Mt. Kiamo",
+      "imageFile": "Mt. Kiamo.jpg",
+      "difficulty": "Hard",
+      "time": "4–6 hours",
+      "distanceKm": 11,
+      "entryFee": 100,
+      "environmentalFee": 50,
+      "guideFees": { "standard": 150, "premium": 500 },
+      "ratio": "1:5",
+      "summary": "Longer approach with endurance-demanding sections and forest cover.",
+      "features": ["Endurance", "Forest Cover", "Challenging"]
+    }
+  ];
+
+  function getMountains(){
+    // Return static data directly - no fetch needed!
+    return Promise.resolve(MOUNTAINS_DATA);
   }
 
   function mountCard(m){
